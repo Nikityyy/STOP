@@ -1,0 +1,8 @@
+namespace STOP
+{
+    [default_interface]
+    runtimeclass OverlayWindow : Microsoft.UI.Xaml.Window
+    {
+        OverlayWindow();
+    }
+}

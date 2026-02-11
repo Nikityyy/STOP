@@ -1,0 +1,67 @@
+# ===============================================
+# Visual Studio & Solution Files
+# ===============================================
+.vs/
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.cache
+
+# ===============================================
+# Build Output Directories
+# ===============================================
+# Identified from image: x64 is the specific platform output
+x64/
+x86/
+./Debug/
+./Release/
+ARM/
+ARM64/
+
+# ===============================================
+# NuGet Packages
+# ===============================================
+# We keep packages.config, but ignore the actual downloaded libraries
+packages/
+!packages/packages.config
+
+# ===============================================
+# Windows App SDK / WinUI / UWP Artifacts
+# ===============================================
+# Identified from image: These contain build artifacts
+AppPackages/
+BundleArtifacts/
+Generated Files/
+
+# ===============================================
+# Intermediate Build Files & Resource Temporaries
+# ===============================================
+# Object files, precompiled headers, etc.
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.pch
+*.ipch
+
+# Resource editor binary cache (Seen in image: STOP.APS)
+*.APS
+
+# Resource Compiler temp files (Seen in image: RCa18604)
+RCa*
+
+# ===============================================
+# Signing Keys
+# ===============================================
+# It is general security practice to ignore auto-generated test keys
+# Seen in image: STOP_TemporaryKey.pfx
+*_TemporaryKey.pfx
+
+# ===============================================
+# OS Generated Files
+# ===============================================
+Thumbs.db
+Desktop.ini
+.DS_Store

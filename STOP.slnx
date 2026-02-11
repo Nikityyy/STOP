@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="STOP/STOP.vcxproj" Id="92f0edcf-db05-40e1-b68b-c600be94ea10">
+    <Deploy />
+  </Project>
+</Solution>

@@ -1,0 +1,36 @@
+﻿<Window
+    x:Class="STOP.OverlayWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid x:Name="RootGrid" 
+          Background="#1A1A1A" 
+          BorderBrush="Red" 
+          BorderThickness="2" 
+          CornerRadius="12">
+
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="10">
+            <Border Background="Red" CornerRadius="4" HorizontalAlignment="Center" Padding="15,5">
+                <TextBlock Text="SHUTDOWN IMMINENT" FontSize="14" FontWeight="Bold" Foreground="White"/>
+            </Border>
+
+            <TextBlock x:Name="FinalCountdown" 
+                       Text="05:00" 
+                       FontSize="80" 
+                       Foreground="Red" 
+                       FontFamily="Consolas"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="System will stop shortly." Foreground="White" HorizontalAlignment="Center" FontSize="16"/>
+
+            <Button x:Name="ShutdownNowBtn"
+                    Content="SHUT DOWN NOW" 
+                    Click="ShutdownNow_Click"
+                    Style="{StaticResource AccentButtonStyle}"
+                    Background="Red" Foreground="White"
+                    FontSize="14" Padding="30,8"
+                    HorizontalAlignment="Center" Margin="0,15,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
